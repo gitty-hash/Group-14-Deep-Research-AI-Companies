@@ -1,6 +1,34 @@
 {
-  "checkedAt": "2026-11-29T22:04:08.509Z",
+  "checkedAt": "2026-12-01T05:36:16.866Z",
   "news": [
+    {
+      "company": "Google",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "date": "2026-11-30T17:00:00.000Z",
+      "publisher": "blog.google"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30T08:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-11-30T00:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "date": "2026-11-30T00:00:00.000Z",
+      "publisher": "openai.com"
+    },
     {
       "company": "Google",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -52,13 +80,6 @@
     },
     {
       "company": "OpenAI",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "date": "2026-11-24T00:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "date": "2026-11-24T00:00:00.000Z",
@@ -66,9 +87,9 @@
     },
     {
       "company": "OpenAI",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "date": "2026-11-23T21:20:00.000Z",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "date": "2026-11-24T00:00:00.000Z",
       "publisher": "openai.com"
     },
     {
@@ -100,20 +121,6 @@
       "publisher": "blog.google"
     },
     {
-      "company": "OpenAI",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "date": "2026-11-23T08:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "date": "2026-11-23T08:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
       "company": "Meta",
       "title": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
       "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
@@ -142,13 +149,6 @@
       "publisher": "blog.google"
     },
     {
-      "company": "Google",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "date": "2026-11-19T18:00:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
       "company": "Meta",
       "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
       "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
@@ -161,13 +161,6 @@
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "date": "2026-11-18T00:00:00.000Z",
       "publisher": "www.anthropic.com"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
-      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
-      "date": "2026-11-17T18:00:31.000Z",
-      "publisher": "about.fb.com"
     },
     {
       "company": "Anthropic",
@@ -283,80 +276,80 @@
       "company": "Meta",
       "source": "https://about.fb.com/feed/",
       "status": "ok",
-      "items": 6,
-      "hash": "73db81882fa3db62fa2979fceeab0c76e1c0b2fbfd576990f60690d19904a489",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://openai.com/news/rss.xml",
-      "status": "ok",
-      "items": 8,
-      "hash": "d7d09ac9bbdcd293e2ca4c3ed72838d3b111249bff027954dd986a73500f0963",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "items": 5,
+      "hash": "cfe6d1940d15653b3d3a558a264fc63509b793daed0d243b5ebf3e3cdc4e901d",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "Google",
       "source": "https://blog.google/rss/",
       "status": "ok",
       "items": 8,
-      "hash": "3255c6b7a80a1ba48a9b18b52fbbd3978a3e601cc5198d248ba7a801336c43a9",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "b82865779230f1feb02321f4b9a18048149bd39fb6a8fe554ea61fd59f1075c8",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 8,
+      "hash": "4e6438674566a74bd53b51c27360e7fd65ac731012b9703d47c2f799cd3e4a61",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "Anthropic",
       "source": "https://www.anthropic.com/news",
       "status": "ok",
       "items": 8,
-      "hash": "9ce22ba88008758d8ea34bec51f7e4ffdcd1707fa7b2dea6a6967564c8c80105",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "cd5160083d2b04b6f6b81bfe191c3235437678a053f2f67f26d6056487e14e0d",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "Google",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
       "status": "error",
       "message": "Unapproved source domain",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
       "status": "ok",
       "items": 1,
-      "hash": "48118f5890a4ca44ed073233c58abb1c51b3dfffe26e349be1f302ab391b1ccb",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "8c84daba5324e4445911a1a4c05a9d34c7b874033130d0d30e9773235253ee36",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "status": "ok",
       "items": 1,
-      "hash": "527b6100046b59a8148e89418d2801e48718b3d735c83d16565342df8529615d",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "7903f78cdf6520f02400fd433379d1feb75de91883f33b9d6e3d23967bd767b9",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "status": "ok",
       "items": 1,
-      "hash": "8cc66067bde5dc9e2b1984e015efb348be3c2d7db4201d5a84946594e37f6b6e",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "0d9a797975f791f62daeb52797baed23d592b86b19834c999661f9918e2adc67",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "Anthropic",
       "source": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "ok",
       "items": 4,
-      "hash": "6b03a7e49587b6409df6e1471c0f8ee01041c7560ccca00071ec2ca7f2645458",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "d4e104e7223ef31f16b44cc284645b5067a6d37df37610b4156bda1b3aac22af",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     },
     {
       "company": "Meta",
       "source": "https://dev.meta.ai/docs/pricing-rate-limits",
       "status": "ok",
       "items": 1,
-      "hash": "a3f141520feeb7d7a51d5267b73cf9f8318e7f4979881c268b5a6dd0857774ab",
-      "checkedAt": "2026-11-29T22:04:08.509Z"
+      "hash": "5553cd7ea345cf1ade3047173bb278f07bb1222c9cffff1e0b3b4044fa13f1ca",
+      "checkedAt": "2026-12-01T05:36:16.866Z"
     }
   ],
   "persistent": false,
