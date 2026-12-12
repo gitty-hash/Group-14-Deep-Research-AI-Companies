@@ -1,17 +1,38 @@
 {
-  "checkedAt": "2026-12-11T07:30:20.023Z",
+  "checkedAt": "2026-12-12T07:28:33.606Z",
   "news": [
     {
+      "company": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11T19:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
       "company": "Google",
-      "title": "The American Medical Association brings our AI training to healthcare professionals.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
-      "date": "2026-12-10T17:00:00.000Z",
+      "title": "10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "date": "2026-12-11T17:00:00.000Z",
       "publisher": "blog.google"
+    },
+    {
+      "company": "OpenAI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11T00:00:00.000Z",
+      "publisher": "openai.com"
     },
     {
       "company": "Google",
       "title": "Hand off more to-dos with new connected apps in Gemini.",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "date": "2026-12-10T17:00:00.000Z",
+      "publisher": "blog.google"
+    },
+    {
+      "company": "Google",
+      "title": "The American Medical Association brings our AI training to healthcare professionals.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
       "date": "2026-12-10T17:00:00.000Z",
       "publisher": "blog.google"
     },
@@ -86,31 +107,10 @@
       "publisher": "openai.com"
     },
     {
-      "company": "Google",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "date": "2026-12-09T17:00:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
       "company": "OpenAI",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "date": "2026-12-09T16:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "date": "2026-12-09T09:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "2026-12-08T18:00:00.000Z",
       "publisher": "openai.com"
     },
     {
@@ -172,6 +172,21 @@
   ],
   "prices": [
     {
+      "id": "gpt-6-luna",
+      "input": 0.1,
+      "output": 0.5
+    },
+    {
+      "id": "muse-spark-1.3",
+      "input": 0.1,
+      "output": 0.2
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "input": 2,
+      "output": 10
+    },
+    {
       "id": "gpt-6-astra",
       "input": 10,
       "output": 50
@@ -195,21 +210,6 @@
       "id": "claude-haiku-5-5",
       "input": 0.1,
       "output": 0.5
-    },
-    {
-      "id": "gpt-6.1-sol",
-      "input": 2,
-      "output": 10
-    },
-    {
-      "id": "gpt-6-luna",
-      "input": 0.1,
-      "output": 0.5
-    },
-    {
-      "id": "muse-spark-1.3",
-      "input": 0.1,
-      "output": 0.2
     },
     {
       "id": "muse-wonder-1.0",
@@ -243,78 +243,78 @@
       "status": "ok",
       "items": 2,
       "hash": "5f350911b6be62b12a8b5efc56b38985c8b0daefc4fc5edc63603d23d459bd22",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
+      "checkedAt": "2026-12-12T07:28:33.606Z"
     },
     {
       "company": "OpenAI",
       "source": "https://openai.com/news/rss.xml",
       "status": "ok",
       "items": 8,
-      "hash": "a5eede70144ebaf9e6ccf6b974136df105a54148606cc489465e4184460d7d40",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
-    },
-    {
-      "company": "Google",
-      "source": "https://blog.google/rss/",
-      "status": "ok",
-      "items": 6,
-      "hash": "983511a3ad4ac9b6a4ec05aca0ae3a813af80fd9d43cd4824beb868d661e4811",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
+      "hash": "cc6e35d4d9e01db673402bb673af586eb1d0cbe262dfbf766155fb4a2ff84286",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
     },
     {
       "company": "Anthropic",
       "source": "https://www.anthropic.com/news",
       "status": "ok",
       "items": 8,
-      "hash": "efbcd0eaea7c8ec4a16a38777f82d8382f43a1590d3a69dc7c0ba1894eee231b",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
+      "hash": "6df108f62006375a9fbc2ef852f85beef2933086f6083898778dd27e5bbf857f",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
+    },
+    {
+      "company": "Google",
+      "source": "https://blog.google/rss/",
+      "status": "ok",
+      "items": 6,
+      "hash": "56b866067c251c04d434b2e2d0a9825d4ff6412cab15b9e4ee711d22e979c300",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
     },
     {
       "company": "Google",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
       "status": "error",
       "message": "Unapproved source domain",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
-      "status": "ok",
-      "items": 1,
-      "hash": "71d5e374f5094c4fb4dbddb249dcb85fde8dd4ce668d6674ea92101296b16dc4",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
-    },
-    {
-      "company": "Anthropic",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "status": "ok",
-      "items": 4,
-      "hash": "b5b52928e415e9e64fd95140ecde55aeaf2dddaf1bebf1210f8487bb33c3ee92",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
-      "status": "ok",
-      "items": 1,
-      "hash": "1a8da87ec0b47ebdc4928f6b776249ec84897e3caa724271a995df0c1305fe4d",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
+      "checkedAt": "2026-12-12T07:28:33.606Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "status": "ok",
       "items": 1,
-      "hash": "115be8a818fee48e616dba59bbc4bf82c6e67cd603d263d6b4431468572175e2",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
+      "hash": "17eb9da3ce7eb0fe73b66c885fecc7468007deedefea54bfe53a3489392b9ee8",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
     },
     {
       "company": "Meta",
       "source": "https://dev.meta.ai/docs/pricing-rate-limits",
       "status": "ok",
       "items": 1,
-      "hash": "a70adf10932ea06a00c82df791a9fd3ef2e93c16d379290a9286574487d1f930",
-      "checkedAt": "2026-12-11T07:30:20.023Z"
+      "hash": "3fad2c1cfa4edec2841da49c96d8f8817b639cf3847d09595730e7327ae12f7e",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "status": "ok",
+      "items": 1,
+      "hash": "36e281d64a6554e408f84cdffcb36bd65b6a004711c577ffc02531e81f44fc1c",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+      "status": "ok",
+      "items": 1,
+      "hash": "608cc2fef71ea4b2c4741978cc7a11e5b79cb1f142d5c97466cb98dfecda02c3",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
+    },
+    {
+      "company": "Anthropic",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "status": "ok",
+      "items": 4,
+      "hash": "a393c06acac4ffd715700680d7b571ca8e966514e6f61fcd8e2612f0ceaa7746",
+      "checkedAt": "2026-12-12T07:28:33.606Z"
     }
   ],
   "persistent": false,
