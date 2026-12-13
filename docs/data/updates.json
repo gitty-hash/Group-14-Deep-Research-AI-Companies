@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T07:28:33.606Z",
+  "checkedAt": "2026-12-13T05:51:54.738Z",
   "news": [
     {
       "company": "OpenAI",
@@ -172,24 +172,14 @@
   ],
   "prices": [
     {
-      "id": "gpt-6-luna",
-      "input": 0.1,
-      "output": 0.5
-    },
-    {
-      "id": "muse-spark-1.3",
-      "input": 0.1,
-      "output": 0.2
+      "id": "gpt-6-astra",
+      "input": 10,
+      "output": 50
     },
     {
       "id": "gpt-6.1-sol",
       "input": 2,
       "output": 10
-    },
-    {
-      "id": "gpt-6-astra",
-      "input": 10,
-      "output": 50
     },
     {
       "id": "claude-fable-5-1",
@@ -208,6 +198,16 @@
     },
     {
       "id": "claude-haiku-5-5",
+      "input": 0.1,
+      "output": 0.5
+    },
+    {
+      "id": "muse-spark-1.3",
+      "input": 0.1,
+      "output": 0.2
+    },
+    {
+      "id": "gpt-6-luna",
       "input": 0.1,
       "output": 0.5
     },
@@ -243,23 +243,23 @@
       "status": "ok",
       "items": 2,
       "hash": "5f350911b6be62b12a8b5efc56b38985c8b0daefc4fc5edc63603d23d459bd22",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     },
     {
       "company": "OpenAI",
       "source": "https://openai.com/news/rss.xml",
       "status": "ok",
       "items": 8,
-      "hash": "cc6e35d4d9e01db673402bb673af586eb1d0cbe262dfbf766155fb4a2ff84286",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "hash": "0ee07e3c23ab3f479eae496f389b602300442272b04d67b14fa7b58aa0c47102",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     },
     {
       "company": "Anthropic",
       "source": "https://www.anthropic.com/news",
       "status": "ok",
       "items": 8,
-      "hash": "6df108f62006375a9fbc2ef852f85beef2933086f6083898778dd27e5bbf857f",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "hash": "e4e220437fd3d6bb158fa004129193c150a6e68cc4888e8a471f222cce1a4386",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     },
     {
       "company": "Google",
@@ -267,54 +267,54 @@
       "status": "ok",
       "items": 6,
       "hash": "56b866067c251c04d434b2e2d0a9825d4ff6412cab15b9e4ee711d22e979c300",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     },
     {
       "company": "Google",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
       "status": "error",
       "message": "Unapproved source domain",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
-      "status": "ok",
-      "items": 1,
-      "hash": "17eb9da3ce7eb0fe73b66c885fecc7468007deedefea54bfe53a3489392b9ee8",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
-    },
-    {
-      "company": "Meta",
-      "source": "https://dev.meta.ai/docs/pricing-rate-limits",
-      "status": "ok",
-      "items": 1,
-      "hash": "3fad2c1cfa4edec2841da49c96d8f8817b639cf3847d09595730e7327ae12f7e",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
-      "status": "ok",
-      "items": 1,
-      "hash": "36e281d64a6554e408f84cdffcb36bd65b6a004711c577ffc02531e81f44fc1c",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
       "status": "ok",
       "items": 1,
-      "hash": "608cc2fef71ea4b2c4741978cc7a11e5b79cb1f142d5c97466cb98dfecda02c3",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "hash": "2e0dd9e66c1c76bdbe9be3127937dd36ebade65fe7272e4373e88835cb6e2bd1",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "status": "ok",
+      "items": 1,
+      "hash": "6ba9406fe2ec0ecdb6f753b3c7fe4632eaea88c21e25258f9a7c8c6c74d44e5b",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     },
     {
       "company": "Anthropic",
       "source": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "ok",
       "items": 4,
-      "hash": "a393c06acac4ffd715700680d7b571ca8e966514e6f61fcd8e2612f0ceaa7746",
-      "checkedAt": "2026-12-12T07:28:33.606Z"
+      "hash": "be58fbc958a985366fa1073349496dc5d979c9c93098f19ccbf38f1b75a1bcd5",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
+    },
+    {
+      "company": "Meta",
+      "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "status": "ok",
+      "items": 1,
+      "hash": "d7f654f84fa0878ddb8a6d3ebfe5f638ee3b8bc46d99b0e0262c1d31a9f1d96e",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "status": "ok",
+      "items": 1,
+      "hash": "a37b39db477a4dc0074444b9e0ff6c6ab3a7fe93dc286abacde0a5388febd33d",
+      "checkedAt": "2026-12-13T05:51:54.738Z"
     }
   ],
   "persistent": false,
