@@ -1,6 +1,69 @@
 {
-  "checkedAt": "2026-12-14T05:29:20.306Z",
+  "checkedAt": "2026-12-15T11:53:45.699Z",
   "news": [
+    {
+      "company": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "date": "2026-12-14T20:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14T18:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14T18:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "Google",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date": "2026-12-14T17:00:00.000Z",
+      "publisher": "blog.google"
+    },
+    {
+      "company": "Google",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "date": "2026-12-14T17:00:00.000Z",
+      "publisher": "blog.google"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14T12:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14T00:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "date": "2026-12-14T00:00:00.000Z",
+      "publisher": "openai.com"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14T00:00:00.000Z",
+      "publisher": "openai.com"
+    },
     {
       "company": "OpenAI",
       "title": "Introducing GPT‑6.3 Astra",
@@ -14,13 +77,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
       "date": "2026-12-11T17:00:00.000Z",
       "publisher": "blog.google"
-    },
-    {
-      "company": "OpenAI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "date": "2026-12-11T00:00:00.000Z",
-      "publisher": "openai.com"
     },
     {
       "company": "Google",
@@ -44,81 +100,11 @@
       "publisher": "about.fb.com"
     },
     {
-      "company": "OpenAI",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "date": "2026-12-10T15:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "date": "2026-12-10T14:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "date": "2026-12-10T12:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "date": "2026-12-10T08:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "Google",
-      "title": "These organizations are applying AI to climate and nature solutions",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-      "date": "2026-12-10T02:00:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
       "company": "Anthropic",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "date": "2026-12-10T00:00:00.000Z",
       "publisher": "www.anthropic.com"
-    },
-    {
-      "company": "Google",
-      "title": "Raising the bar on quality in Gemini Notebook",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
-      "date": "2026-12-09T23:00:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
-      "company": "Google",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "date": "2026-12-09T22:30:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
-      "company": "OpenAI",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "date": "2026-12-09T18:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "2026-12-09T16:00:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "Meta",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "date": "2026-12-07T14:00:55.000Z",
-      "publisher": "about.fb.com"
     },
     {
       "company": "Anthropic",
@@ -172,19 +158,14 @@
   ],
   "prices": [
     {
-      "id": "gpt-6-astra",
-      "input": 10,
-      "output": 50
-    },
-    {
       "id": "gpt-6.1-sol",
       "input": 2,
       "output": 10
     },
     {
-      "id": "gpt-6-luna",
-      "input": 0.1,
-      "output": 0.5
+      "id": "gpt-6-astra",
+      "input": 10,
+      "output": 50
     },
     {
       "id": "claude-fable-5-1",
@@ -207,9 +188,15 @@
       "output": 0.5
     },
     {
+      "id": "gpt-6-luna",
+      "input": 0.1,
+      "output": 0.5
+    },
+    {
       "id": "muse-spark-1.3",
       "input": 0.1,
-      "output": 0.2
+      "output": 0.2,
+      "retained": true
     },
     {
       "id": "muse-wonder-1.0",
@@ -241,80 +228,79 @@
       "company": "Meta",
       "source": "https://about.fb.com/feed/",
       "status": "ok",
-      "items": 2,
-      "hash": "5f350911b6be62b12a8b5efc56b38985c8b0daefc4fc5edc63603d23d459bd22",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "items": 1,
+      "hash": "9b809276273d285e43b60edd1f629f42701ab5988dd4893e1d2219ba5ee8a088",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
       "company": "OpenAI",
       "source": "https://openai.com/news/rss.xml",
       "status": "ok",
       "items": 8,
-      "hash": "d0c1aaa1c0668d7f838a4329b77847e3f5ba26525b4725388060704720d8b506",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
-    },
-    {
-      "company": "Google",
-      "source": "https://blog.google/rss/",
-      "status": "ok",
-      "items": 6,
-      "hash": "56b866067c251c04d434b2e2d0a9825d4ff6412cab15b9e4ee711d22e979c300",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "hash": "e084ff3a5e85fdb570f4628d92316aa7ebe37a09640f27e1f5300861d3849e9a",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
       "company": "Anthropic",
       "source": "https://www.anthropic.com/news",
       "status": "ok",
       "items": 8,
-      "hash": "56c0072c2ecd0beec2369773ecbe36c8fc7ab93b4d1fdd68736f30dce0e7b34c",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "hash": "2d24245dfca605715804f6019fbb48ac8e15f65defdf11540662abd91a6614f9",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+      "company": "Google",
+      "source": "https://blog.google/rss/",
       "status": "ok",
-      "items": 1,
-      "hash": "b68ccb10d225a21c965fdd7cb303d5d6c5b5806e0a9b11c571395eead308ef70",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "items": 5,
+      "hash": "e999e485b04fb5372eec5cbdf9ab9baafd9cf6dc197b2ba42cde8ec62cecd108",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "status": "ok",
       "items": 1,
-      "hash": "2300579000c9b406b9f97e1523a066a18a3efc3e06fb9ce68272254268366763",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "hash": "78b800fb47d556b2b4dba1388bb7afb7805874d6feba216bdef9d49d61a248de",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
       "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
       "status": "ok",
       "items": 1,
-      "hash": "4301360f43585baa6194581093641835fade32f7efb207ecca265565ced4ce4a",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "hash": "d82a5de71e89fad8c11a607ff5343bec6efd7688c3e6a8eb671ece8146363d34",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
+    },
+    {
+      "company": "Meta",
+      "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "status": "error",
+      "message": "Price structure could not be verified; reviewed rates retained",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
       "company": "Anthropic",
       "source": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "ok",
       "items": 4,
-      "hash": "081151305cd8154ee4ceb6f14dfbc4131a359ab34d9b5be9e91688bfb33f748d",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "hash": "6498658b53d08167350a176b7b6408c80c9a899a5fda6815cb1a257d6e1c538d",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
       "company": "Google",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
       "status": "error",
       "message": "Unapproved source domain",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     },
     {
-      "company": "Meta",
-      "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "status": "ok",
       "items": 1,
-      "hash": "0ce3df3c78fb1cca8016d565efd3acc21f2f8d3f119832d9480278e49438d3b6",
-      "checkedAt": "2026-12-14T05:29:20.306Z"
+      "hash": "bd4ff5a362187f3e1fafd2285fd10ebe76fe4043606b2895e3778156143a0415",
+      "checkedAt": "2026-12-15T11:53:45.699Z"
     }
   ],
   "persistent": false,
