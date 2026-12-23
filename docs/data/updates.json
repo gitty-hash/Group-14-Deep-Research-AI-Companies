@@ -1,6 +1,20 @@
 {
-  "checkedAt": "2026-12-22T20:43:53.565Z",
+  "checkedAt": "2026-12-23T20:29:03.690Z",
   "news": [
+    {
+      "company": "Google",
+      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "date": "2026-12-23T02:00:00.000Z",
+      "publisher": "blog.google"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23T00:00:00.000Z",
+      "publisher": "openai.com"
+    },
     {
       "company": "Google",
       "title": "How we got Gemini back to the frontier",
@@ -69,13 +83,6 @@
       "title": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
       "date": "2026-12-21T05:44:00.000Z",
-      "publisher": "openai.com"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "date": "2026-12-21T00:00:00.000Z",
       "publisher": "openai.com"
     },
     {
@@ -149,13 +156,6 @@
       "publisher": "blog.google"
     },
     {
-      "company": "Google",
-      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-      "date": "2026-12-16T17:00:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
       "company": "Meta",
       "title": "Tell Your Story With New Muse Image and Video Features",
       "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
@@ -214,14 +214,14 @@
   ],
   "prices": [
     {
-      "id": "gpt-6-astra",
-      "input": 10,
-      "output": 50
-    },
-    {
       "id": "gpt-6.1-sol",
       "input": 2,
       "output": 10
+    },
+    {
+      "id": "gpt-6-astra",
+      "input": 10,
+      "output": 50
     },
     {
       "id": "gpt-6-luna",
@@ -280,83 +280,83 @@
   ],
   "logs": [
     {
-      "company": "Google",
-      "source": "https://blog.google/rss/",
-      "status": "ok",
-      "items": 8,
-      "hash": "2e43a69a2c3c0de032521ac1228ef3e63898ee57c4ebf3e6ea89f86edccdadfa",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
-    },
-    {
       "company": "Meta",
       "source": "https://about.fb.com/feed/",
       "status": "ok",
       "items": 6,
       "hash": "5304e60cd252df19d468de049e7c617ea17ada6e93f7ef80554e33de3e36a153",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
+      "checkedAt": "2026-12-23T20:29:03.690Z"
     },
     {
       "company": "OpenAI",
       "source": "https://openai.com/news/rss.xml",
       "status": "ok",
       "items": 8,
-      "hash": "7a4ab30677c63039a09518fa5b90dc64691a47771d9f4440d85279bb52e6cb40",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
+      "hash": "21642ba32875812a23214385c7969a6bc2604954c6c48987bd0cba1fcf1eef5c",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
+    },
+    {
+      "company": "Google",
+      "source": "https://blog.google/rss/",
+      "status": "ok",
+      "items": 8,
+      "hash": "07ec204e0f815ad0c6797772548c906c3c294f35b5e9e45449aae154b2bc7902",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
     },
     {
       "company": "Anthropic",
       "source": "https://www.anthropic.com/news",
       "status": "ok",
       "items": 8,
-      "hash": "52d9ee68822a6b0f139eb6a8f5a28855281e63dec6a5d7826fd7d1d007069c21",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
-      "status": "ok",
-      "items": 1,
-      "hash": "4cc8eac0735a351fd86e56624ae2dabb3e2c012c0654396ce2856dd5de6a81aa",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
+      "hash": "08e41b8e9fb635aecf313eaa44d23502c16e33c9424ade552d5ba085d9bc7a69",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "status": "ok",
       "items": 1,
-      "hash": "dd63815254050ba3033b008cc855b0608141bedcc392b3fb18080bebd112bc3d",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
-      "status": "ok",
-      "items": 1,
-      "hash": "5fc8753ca033847af79d139e48aa80ed2ccb4357a45893c316c77e6bdecc50f5",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
-    },
-    {
-      "company": "Anthropic",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "status": "ok",
-      "items": 4,
-      "hash": "c6d2c82b2a3a17ead37dcba1c0fb62ff8b07c71935d78e1b6461bc509ebac98a",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
+      "hash": "eb9b355afee3d2327fcaae89210c06f44970a1ba9d01b28e91eba0be738088c5",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
     },
     {
       "company": "Google",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
       "status": "error",
       "message": "Unapproved source domain",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
+      "checkedAt": "2026-12-23T20:29:03.690Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+      "status": "ok",
+      "items": 1,
+      "hash": "56273497469b59967ee74c1a84fd398dd34f38c8067032101ce812cbae8d8903",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "status": "ok",
+      "items": 1,
+      "hash": "45c499dab26967ef2264c8a26e0fb178c0c3b9ac078a660117ef496152a1ebd9",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
+    },
+    {
+      "company": "Anthropic",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "status": "ok",
+      "items": 4,
+      "hash": "459eb8b3a42920fd698db46b5acd00a3380e03ac0b94a54c0ffa680bb8c1e4ba",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
     },
     {
       "company": "Meta",
       "source": "https://dev.meta.ai/docs/pricing-rate-limits",
       "status": "ok",
       "items": 1,
-      "hash": "570c037eaf9a2d680aea0e3557c518ff4dfc6039baf5213b14f92fc844bb2354",
-      "checkedAt": "2026-12-22T20:43:53.565Z"
+      "hash": "8eaa7e4fcfa00074dd36e2455d79fbd90aa1d3bf3e66e30a4dc501609b69c2fc",
+      "checkedAt": "2026-12-23T20:29:03.690Z"
     }
   ],
   "persistent": false,
