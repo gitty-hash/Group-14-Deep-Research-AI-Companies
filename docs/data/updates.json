@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T20:26:47.245Z",
+  "checkedAt": "2026-12-26T19:18:50.851Z",
   "news": [
     {
       "company": "Google",
@@ -285,7 +285,23 @@
       "status": "ok",
       "items": 8,
       "hash": "07ec204e0f815ad0c6797772548c906c3c294f35b5e9e45449aae154b2bc7902",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "checkedAt": "2026-12-26T19:18:50.851Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 8,
+      "hash": "718a64e41b586c161a235746b8fa2d9ad7be996a70291c2535805e00247bb348",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
+    },
+    {
+      "company": "Anthropic",
+      "source": "https://www.anthropic.com/news",
+      "status": "ok",
+      "items": 8,
+      "hash": "2a6a4fd84899314658dce3f89b1609588c83d4a9b078aa1a99a8aeb004e6d989",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     },
     {
       "company": "Meta",
@@ -293,70 +309,54 @@
       "status": "ok",
       "items": 6,
       "hash": "5304e60cd252df19d468de049e7c617ea17ada6e93f7ef80554e33de3e36a153",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://openai.com/news/rss.xml",
-      "status": "ok",
-      "items": 8,
-      "hash": "429d0e7b2863806a46c6ef2c0cf2ab8bc5ad6bf0b34fa2724f441b6bdeb4f29d",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
-    },
-    {
-      "company": "Anthropic",
-      "source": "https://www.anthropic.com/news",
-      "status": "ok",
-      "items": 8,
-      "hash": "42345ee760921e60294fe776c30f50f96ab09c66076c07387c2d630071f14dfd",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
-    },
-    {
-      "company": "Google",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "status": "error",
-      "message": "Unapproved source domain",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "status": "ok",
       "items": 1,
-      "hash": "0b6d16f34ce2c750bb07ab81a0a4d87735ffc3a1511f2070f506011e570415cd",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "hash": "71b310b42d352cba1ba881ff6aba5668d6502119d15066f3918c61290039bd74",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
+    },
+    {
+      "company": "Google",
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "status": "error",
+      "message": "Unapproved source domain",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
       "status": "ok",
       "items": 1,
-      "hash": "98fcc1961751b1fc3dd669c7bb4704ecfab5a85ab8dd338d78645c13a05e98e1",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "hash": "4a6bbdccf996d12c140c33bf0db84b7f3e08bbceb6430b4f4855ffc705b6e5f7",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "status": "ok",
       "items": 1,
-      "hash": "2f327847f472233d12ece38ac1dbc042538f83a18aa7ea6c8e152a4f885bdb7d",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "hash": "a03ed2fb44cca8f993f82a32f40c5ed33931b6e7146e8cb11ecae2ec2d9c4939",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     },
     {
       "company": "Anthropic",
       "source": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "ok",
       "items": 4,
-      "hash": "6be79db368df5c4a1faec99f0a5f191809e27209a68b5b3c78464b7b08f8d582",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "hash": "495be742322a928b8ec62f1ef5a13b2f3efc3a8d6ead6cbd8632823e87ae0479",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     },
     {
       "company": "Meta",
       "source": "https://dev.meta.ai/docs/pricing-rate-limits",
       "status": "ok",
       "items": 1,
-      "hash": "94e78947b9cf3ca143843d859f808abe5cca60e31209e2c3962fe17653b7e096",
-      "checkedAt": "2026-12-25T20:26:47.245Z"
+      "hash": "5cba4bc21d77efe1aea6d25b81c5dc6846abdd9cd20f6b2dd7b181b0e73a272f",
+      "checkedAt": "2026-12-26T19:18:50.851Z"
     }
   ],
   "persistent": false,
