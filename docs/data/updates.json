@@ -1,6 +1,13 @@
 {
-  "checkedAt": "2026-12-29T00:07:04.417Z",
+  "checkedAt": "2026-12-29T21:45:53.227Z",
   "news": [
+    {
+      "company": "Google",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "publisher": "blog.google"
+    },
     {
       "company": "Google",
       "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
@@ -149,13 +156,6 @@
       "publisher": "blog.google"
     },
     {
-      "company": "Google",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "date": "2026-12-16T20:00:00.000Z",
-      "publisher": "blog.google"
-    },
-    {
       "company": "Meta",
       "title": "Tell Your Story With New Muse Image and Video Features",
       "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
@@ -219,16 +219,6 @@
       "output": 10
     },
     {
-      "id": "gpt-6-luna",
-      "input": 0.1,
-      "output": 0.5
-    },
-    {
-      "id": "gpt-6-astra",
-      "input": 10,
-      "output": 50
-    },
-    {
       "id": "claude-fable-5-1",
       "input": 10,
       "output": 50
@@ -245,6 +235,16 @@
     },
     {
       "id": "claude-haiku-5-5",
+      "input": 0.1,
+      "output": 0.5
+    },
+    {
+      "id": "gpt-6-astra",
+      "input": 10,
+      "output": 50
+    },
+    {
+      "id": "gpt-6-luna",
       "input": 0.1,
       "output": 0.5
     },
@@ -285,78 +285,78 @@
       "status": "ok",
       "items": 6,
       "hash": "5304e60cd252df19d468de049e7c617ea17ada6e93f7ef80554e33de3e36a153",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://openai.com/news/rss.xml",
-      "status": "ok",
-      "items": 8,
-      "hash": "45c2a47ae26654513bc78c1ae8352e18bf84f2816179c1ba7ab4feae9bf43cf8",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     },
     {
       "company": "Google",
       "source": "https://blog.google/rss/",
       "status": "ok",
       "items": 8,
-      "hash": "e0f21a87f178509fc396189af40270b0a886056df00bec4e177f6ea330cefecb",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "hash": "86a62a9e97b6c9e7c2c4d24f8852ff5a15e18bf5334529f5004e7b6d221a8018",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "items": 8,
+      "hash": "9f09900c4ae6e00215957e5ddae36878bf427af531aa7cf2ca85b24a9762d2f8",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     },
     {
       "company": "Anthropic",
       "source": "https://www.anthropic.com/news",
       "status": "ok",
       "items": 8,
-      "hash": "21b339c99a2a0d86cf35096bfb987e7c434f1f52b629935fe268533f319030ea",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "hash": "4b395adae05ee63a4e645b23b43a0afc66cb481cc2c40ee1dbc360d557a565ac",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     },
     {
       "company": "OpenAI",
       "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "status": "ok",
       "items": 1,
-      "hash": "78450bc694e1cb6edc6855824a7c30b53be961f94dc361f2953b339de39621c4",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
-      "status": "ok",
-      "items": 1,
-      "hash": "6f23f6ecdd7b63e1728be0321c15e2b22cf77e9fe34a44a120be3dc0ba0041fc",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
-    },
-    {
-      "company": "OpenAI",
-      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
-      "status": "ok",
-      "items": 1,
-      "hash": "0976e877b46f290880f8112bfb2228439a9023e78f1c27d1e70e0fffc952f461",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "hash": "0aec202e12eadf2c0e2174f3df12010791cdd40add5d91d3bec3270c2655187c",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     },
     {
       "company": "Anthropic",
       "source": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "ok",
       "items": 4,
-      "hash": "a8968f4aa087f633007adedade518115df0e91d7fcda97bd658ca275c8c6d177",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "hash": "b87be20952e51765f582c5aab8e3747a21f95f161bf66d0d96a62dac35518a10",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     },
     {
-      "company": "Google",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "status": "error",
-      "message": "Unapproved source domain",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+      "status": "ok",
+      "items": 1,
+      "hash": "15f39f074e9c414b394bc319e1c3d4c2f62e02f2e465b3587d273a6639a7280f",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
+    },
+    {
+      "company": "OpenAI",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "status": "ok",
+      "items": 1,
+      "hash": "3858f434577eaf05f5a9d7e1965118eabad04e94f824934c79ca408514858168",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     },
     {
       "company": "Meta",
       "source": "https://dev.meta.ai/docs/pricing-rate-limits",
       "status": "ok",
       "items": 1,
-      "hash": "e7e676d361ff43a765afded0e9436ffeb2b64ba6e6a208a000c690ed4facbf2a",
-      "checkedAt": "2026-12-29T00:07:04.417Z"
+      "hash": "5b01abab7c6dace372166ef3acf0aceb059f93b342a83a8777375c73ce0cc989",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
+    },
+    {
+      "company": "Google",
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "status": "error",
+      "message": "Unapproved source domain",
+      "checkedAt": "2026-12-29T21:45:53.227Z"
     }
   ],
   "persistent": false,
